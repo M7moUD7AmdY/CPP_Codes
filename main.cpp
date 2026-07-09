@@ -9,13 +9,13 @@
 // #include "Week22/operators.hpp"
 // #include "Week23/temps.hpp"
 // #include "Week23/arrtemp.hpp"
-#include "Week23/classtemp.hpp"
-
+// #include "Week23/classtemp.hpp"
+#include "Week24/temp_specialized.h"
 
 
 int main()
 {
-    classtemp();
+    temp_specialized();
     return 0;
 }
 
