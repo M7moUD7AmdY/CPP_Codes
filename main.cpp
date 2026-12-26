@@ -1,6 +1,9 @@
 #include <format>
 #include <iostream>
 #include <numeric>
+#include <utility>
+#include<string>
+using namespace std;
 // #include "Week1/session_5.hpp"
 // #include "Week2/session_6.hpp"
 // #include "Week7/session32.hpp"
@@ -16,21 +19,15 @@
 // #include "Week25/STL_Vectors.hpp"
 // #include "Week25/STL_Array.hpp"
 // #include "Week25/STL_Deque.hpp"
-#include "Week25/STL_List.hpp"
+// #include "Week25/STL_List.hpp"
+// #include "Week26/pair.hpp"
+#include "Week32/exception.hpp"
 
 
 
 int main()
 {
-    STL_List();
+    ex();
     return 0;
 }
 
-namespace t3{
-   
-    void show()
-    {
-        cout<<"t3 show"<<endl;
-    }
-
-}

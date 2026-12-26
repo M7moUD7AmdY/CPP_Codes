@@ -20,5 +20,10 @@ void  STL_List()
 {
 
     //creat 
+    list<int>l(5,10);
+    print_list(l);
+
+    cout<<l.begin()->next ;
+
 
 }
